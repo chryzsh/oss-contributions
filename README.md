@@ -3,7 +3,7 @@
 Pull requests to other people's repos. Excludes PRs to my own repos.
 Regenerated automatically from `gh search prs --author=chryzsh`.
 
-**121 total** across **29 repos** — 68 merged, 33 open, 20 closed.
+**121 total** across **29 repos** — 69 merged, 32 open, 20 closed.
 
 ## SCCM / ConfigMgr (43)
 
@@ -460,7 +460,7 @@ Regenerated automatically from `gh search prs --author=chryzsh`.
 <tr>
 <td>2026-11-23</td>
 <td><a href="https://github.com/amosblomqvist/learnharness/pull/909">#909 Wrap long inline code inside the quiz card</a></td>
-<td>🟢 Open</td>
+<td>🟣 Merged</td>
 </tr>
 <tr>
 <td>2026-11-15</td>
@@ -734,4 +734,4 @@ Forks with commits on some branch that aren't in an already-tracked PR above. Au
 | 2024-11-18 | [linux_bof](https://github.com/chryzsh/linux_bof) | [outflanknl/nix_bof_template](https://github.com/outflanknl/nix_bof_template) | `main` (+4) | Added netstat and uname BOFs, fixed a syscall ID and a type bug in beacon.h |
 | 2022-12-19 | [TIBER-Cases](https://github.com/chryzsh/TIBER-Cases) | [jstnk9/TIBER-Cases](https://github.com/jstnk9/TIBER-Cases) | `main` (+1) | Updated for TheHive5 compatibility |
 
-_Last updated: 2026-12-07 17:50 UTC_
+_Last updated: 2026-12-14 23:50 UTC_
